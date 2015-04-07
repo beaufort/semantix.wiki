@@ -22,4 +22,15 @@ The Semantix source code is organised into the following modules:
 - **```semantix-etl-cl```**: Command line Extract Transform and Load (ETL) classes for loading tabular data into a SKOS thesaurus
 
 
-###Extract Transform and Load
+###Extract Transform and Load (ETL)
+
+Semantix provides an API for loading tabular multilingual content into SKOS thesauri. Input data may be provided as MS Excel or CSV files.
+
+####Input Data
+The ETL tool takes as input a tabular **dataset**, which is a set of tables. Currently the ETL tool supports two dataset formats:
+- **Excel**: The input dataset is a single spreadsheet, where each sheet is a table.
+- **CSV**: The input dataset is a directory, where each (CSV) file is considered as a table.
+
+
+
+####Loading Data
