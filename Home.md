@@ -37,7 +37,6 @@ The first row of each table (Excel sheet or CSV file) is the header of the table
 skos:Concept | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:altLabel@en
 Coastline    | Coastline         | Littoral          | Shoreline        | Coast
 Seabed       | Seabed            | Fond Marin        | Seafloor         |
-...
 ```
 
 
