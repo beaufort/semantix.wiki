@@ -31,7 +31,7 @@ The ETL tool takes as input a tabular **dataset**, which is a set of tables. Cur
 - **Excel**: The input dataset is a single spreadsheet, where each sheet is a table.
 - **CSV**: The input dataset is a directory, where each (CSV) file is considered as a table. The separator may be any character. There is not restriction on the file extension.
 
-The first row of each table (Excel sheet or CSV file) is the header of the table (attribute/column names). Columns with the same name are permitted as a way to represent attributes with multiple-cardinality. In addition, attributes may be multilingual. The language associated with an attribute is specified using the sign '@' and a two-letter language code following the attribute name. An example of a data table is provided below.
+The first row of each table (Excel sheet or CSV file) is the header of the table (attribute/column names). Columns with the same name are permitted as a way to represent attributes with multiple cardinality. In addition, attributes may be multilingual. The language associated with an attribute is specified using the sign '@' and a two-letter language code following the attribute name. An example of a data table is provided below.
 
 ```
 skos:Concept | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:altLabel@en
