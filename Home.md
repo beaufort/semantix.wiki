@@ -1,6 +1,7 @@
 Semantix is a [Jena](http://jena.apache.org/documentation/ontology/)-based Java API for managing and querying [SKOS (Simple Knowledge Organization System)](http://www.w3.org/2004/02/skos/) thesauri. The API includes a **Semantic Web Service (SWS)** for delivering thesauri (stored in a Jena TDB triple store), and an **Extract, Transform, and Load (ETL)** tool for loading content into the triple store.
 
 ###Source Code
+
 The source code is available on GitHub at https://github.com/beaufort/semantix. Please be aware of the following two dependencies, which are available on GitHub:
 - [cmrc-tabular](https://github.com/beaufort/cmrc-tabular): An API for reading tabular multi-lingual data
 - [cmrc-util](https://github.com/beaufort/cmrc-util): Miscellaneous basic classes shared by Beaufort projects
@@ -8,11 +9,17 @@ The source code is available on GitHub at https://github.com/beaufort/semantix. 
 As cmrc-util and cmrc-tabular are not available on a Maven repository yet, you will need to check them out from GitHub.
 
 ###Code Structure
+
 The Semantix source code is organised into the following modules:
 - **```semantix-base```**: Defines the basic model for semantic information
+- **```semantix-skos-model```**: Defines the core model classes for SKOS thesauri
 - **```semantix-jena```**: Defines custom Jena classes, such as selectors and filters
+- **```semantix-skos-jena```**: Jena implementation of the SKOS model
 - **```semantix-lucene```**: Defines custom Lucene analysers
+- **```semantix-skos-index```**: Defines classes for accessing indexed SKOS thesauri
+- **```semantix-thesaurus```**: Defines high-level classes for accessing SKOS thesauri
+- **```semantix-etl```**: Contains Extract Transform and Load (ETL) classes for loading tabular data into a SKOS thesaurus
+- **```semantix-etl-cl```**: Command line Extract Transform and Load (ETL) classes for loading tabular data into a SKOS thesaurus
 
 
 ###Extract Transform and Load
-
