@@ -38,7 +38,6 @@ skos:Concept | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:a
 Coastline    | Coastline         | Littoral          | Shoreline        | Coast
 Seabed       | Seabed            | Fond Marin        | Seafloor         |
 ...
-
 ```
 
 
