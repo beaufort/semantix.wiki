@@ -29,7 +29,16 @@ Semantix provides an API for loading tabular multilingual content into SKOS thes
 ####Input Data
 The ETL tool takes as input a tabular **dataset**, which is a set of tables. Currently the ETL tool supports two dataset formats:
 - **Excel**: The input dataset is a single spreadsheet, where each sheet is a table.
-- **CSV**: The input dataset is a directory, where each (CSV) file is considered as a table.
+- **CSV**: The input dataset is a directory, where each (CSV) file is considered as a table. The separator may be any character. There is not restriction on the file extension.
+
+The first row of each table (Excel sheet or CSV file) is the header of the table (attribute/column names). Columns with the same name are permitted as a way to represent multiple-cardinality attributes. Attributes may be multilingual.
+
+```
+skos:Concept            | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:altLabel@en
+http://ex.com#Coastline | Coastline         | Littoral          | Shoreline        | Coast
+http://ex.com#Seabed    | Seabed            | Fond Marin        | Seafloor         |
+
+```
 
 
 
