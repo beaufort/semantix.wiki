@@ -34,9 +34,11 @@ The ETL tool takes as input a tabular **dataset**, which is a set of tables. Cur
 The first row of each table (Excel sheet or CSV file) is the header of the table (attribute/column names). Columns with the same name are permitted as a way to represent multiple-cardinality attributes. Attributes may be multilingual.
 
 ```
-**skos:Concept | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:altLabel@en**
-Coastline      | Coastline         | Littoral          | Shoreline        | Coast
-Seabed         | Seabed            | Fond Marin        | Seafloor         |
+skos:Concept | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:altLabel@en
+```
+```
+Coastline    | Coastline         | Littoral          | Shoreline        | Coast
+Seabed       | Seabed            | Fond Marin        | Seafloor         |
 
 ```
 
