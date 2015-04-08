@@ -18,7 +18,7 @@ The Semantix source code is organised into the following modules:
     ---------------------------------
     |   Semantic Web Service (SWS)  |
     |                               |    Content is delivered to the web
-    |  ---------------------------  |    through the Semantic Web Service
+    |  ---------------------------  |    via the Semantic Web Service.
     |  |      Semantix API       |  |
     ---|     Jena & Lucene       |---
        ---------------------------
@@ -28,7 +28,7 @@ The Semantix source code is organised into the following modules:
      ------------        ----------
    /              \    /            \    Content is stored in a Jena TDB
   | Jena TDB Store |  | Lucene Index |   triple store, and indexed using
-   \              /    \            /    Apache Lucene
+   \              /    \            /    Apache Lucene.
      ------------        ----------
            |                 |
            ^                 ^           Input Data in Tabular Format
@@ -36,7 +36,8 @@ The Semantix source code is organised into the following modules:
        ---------------------------             |--|--|--|--|
        |            ETL          |  ----<----  |--|--|--|--|
        ---------------------------             |--|--|--|--|
-                                               -------------
-
+       The ETL extracts tabular data,          -------------
+       stores it in the triple store,
+       and indexes it.
 
 ```
