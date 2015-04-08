@@ -1,15 +1,10 @@
-###Loading Content Programatically
-This section explains how to load data into a SKOS thesaurus using the Java API…
-
-_TO DO_
-
 ###Loading Tabular Data Using the provided ETL Tool
 
 Semantix provides and extract transform and load (ETL) tool and API for loading tabular multilingual content into SKOS thesauri. 
 
 ####Input Data
 
-#####Formats
+#####Format
 
 Input data may be provided as MS Excel or CSV files. The ETL tool takes as input a tabular **dataset**, which is a set of tables. Currently the ETL tool supports two dataset formats:
 - **Excel**: The input dataset is a single spreadsheet, where each sheet is a table.
@@ -25,6 +20,8 @@ Coastline    | Coastline         | Littoral          | Shoreline        | Coast
 Seabed       | Seabed            | Fond Marin        | Seafloor         |
 ```
 
+ETL input datasets must follow a set of conventions related to table and attribute naming and structure.
+* The first
 
 
 ####Loading Data
