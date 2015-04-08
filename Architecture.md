@@ -13,6 +13,8 @@ The Semantix source code is organised into the following modules:
 
 ###System Architecture
 
+The following diagram illustrates a typical system architecture using Semantix.
+
 ```
     ---------------------------------
     |   Semantic Web Service (SWS)  |
@@ -39,5 +41,4 @@ The Semantix source code is organised into the following modules:
        The ETL extracts tabular data,
        stores it in the triple store,
        and indexes it.
-
 ```
