@@ -42,3 +42,4 @@ The following diagram illustrates a typical system architecture using Semantix.
        stores it in the triple store,
        and indexes it.
 ```
+
