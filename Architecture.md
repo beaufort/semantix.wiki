@@ -27,7 +27,7 @@ The Semantix source code is organised into the following modules:
                            |
                     --------------
                   /                \
-                 |  Jena TDB Store  |                Content is stored in 
+                 |  Jena TDB Store  |      Content is stored in a Jena TDB triple store
                   \                /
                     --------------
                            |
