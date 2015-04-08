@@ -23,8 +23,19 @@ The Semantix source code is organised into the following modules:
                ------|  Jena & Lucene   |------
                      --------------------
                                |
+                              /|\
                                |
-
+                        --------------
+                      /                \
+                     |  Jena TDB Store  |
+                      \                /
+                        --------------
+                               |
+                              /|\
+                               |
+                     --------------------
+                     |        ETL       |
+                     --------------------
 
 
 ```
