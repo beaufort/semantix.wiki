@@ -15,28 +15,28 @@ The Semantix source code is organised into the following modules:
 
 ```
 
-  --------------------------------
-  |  Semantic Web Service (SWS)  |
-  |                              |  Content is delivered to the web through
-  |     --------------------     |  the Semantic Web Service (SWS)
-  |     |   Semantix API   |     |
-  ------|  Jena & Lucene   |------
-        --------------------
-                  |
-                  ^
-                  |
-           --------------
-         /                \
-        |  Jena TDB Store  |  Content is stored in a Jena TDB triple store
-         \                /
-           --------------
-                  |
-                  ^               Input Data in Tabular Format
-                  |                      -------------
-        --------------------             |--|--|--|--|
-        |        ETL       |  ----<----  |--|--|--|--|
-        --------------------             |--|--|--|--|
-                                         -------------
+    ---------------------------------
+    |   Semantic Web Service (SWS)  |
+    |                               |  Content is delivered to the web through
+    |  ---------------------------  |  the Semantic Web Service (SWS)
+    |  |      Semantix API       |  |
+    ---|     Jena & Lucene       |---
+       ---------------------------
+           |                 |
+           ^                 ^
+           |                 |
+     ------------        ----------
+   /              \    /            \
+  | Jena TDB Store |  | Lucene Index |
+   \              /    \            /
+     ------------        ----------
+           |                 |
+           ^                 ^         Input Data in Tabular Format
+           |                 |                 -------------
+       ---------------------------             |--|--|--|--|
+       |            ETL          |  ----<----  |--|--|--|--|
+       ---------------------------             |--|--|--|--|
+                                               -------------
 
 
 ```
