@@ -6,9 +6,9 @@ The source code is available on GitHub at https://github.com/beaufort/semantix. 
 - [cmrc-tabular](https://github.com/beaufort/cmrc-tabular): An API for reading tabular multi-lingual data
 - [cmrc-util](https://github.com/beaufort/cmrc-util): Miscellaneous basic classes shared by Beaufort projects
 
-As cmrc-util and cmrc-tabular are not available on a Maven repository yet, you will need to check them out from GitHub.
+As cmrc-util and cmrc-tabular are not available through a public Maven repository yet, you will need to check theses out from GitHub.
 
-###Code Structure
+###Project Structure
 
 The Semantix source code is organised into the following modules:
 - **```semantix-base```**: Defines the basic model for semantic information
@@ -20,7 +20,6 @@ The Semantix source code is organised into the following modules:
 - **```semantix-thesaurus```**: Defines high-level classes for accessing SKOS thesauri
 - **```semantix-etl```**: Contains Extract Transform and Load (ETL) classes for loading tabular data into a SKOS thesaurus
 - **```semantix-etl-cl```**: Command line Extract Transform and Load (ETL) classes for loading tabular data into a SKOS thesaurus
-
 
 ###Extract Transform and Load (ETL)
 
