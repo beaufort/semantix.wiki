@@ -3,5 +3,5 @@ Semantix is a [Jena](http://jena.apache.org/documentation/ontology/)-based Java 
 * [Download](https://github.com/beaufort/semantix/wiki/Download)
 * [Architecture](https://github.com/beaufort/semantix/wiki/Architecture)
 * [Loading Content](https://github.com/beaufort/semantix/wiki/Loading-Content)
-* [Using the Java API]
-* [Semantic Web Service (SWS)]
+* [Using the Java API](https://github.com/beaufort/semantix/wiki/Using-the-Java-API)
+* [Semantic Web Service (SWS)](https://github.com/beaufort/semantix/wiki/Semantic-Web-Service-(SWS))
