@@ -1,4 +1,7 @@
 Semantix is a [Jena](http://jena.apache.org/documentation/ontology/)-based Java API for managing and querying [SKOS (Simple Knowledge Organization System)](http://www.w3.org/2004/02/skos/) thesauri. The API includes a **Semantic Web Service (SWS)** for delivering thesauri (stored in a Jena TDB triple store), and an **Extract, Transform, and Load (ETL)** tool for loading content into the triple store.
 
-* [How to Get It](https://github.com/beaufort/semantix/wiki/How-to-Get-It)
-* [How to Load Content](https://github.com/beaufort/semantix/wiki/How-to-Load-Content)
+* [Download](https://github.com/beaufort/semantix/wiki/Download)
+* [Architecture](https://github.com/beaufort/semantix/wiki/Architecture)
+* [Loading Content](https://github.com/beaufort/semantix/wiki/Loading-Content)
+* [Using the Java API]
+* [Semantic Web Service (SWS)]
