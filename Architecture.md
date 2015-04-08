@@ -17,8 +17,8 @@ The Semantix source code is organised into the following modules:
 
   --------------------------------
   |  Semantic Web Service (SWS)  |
-  |                              |  Content is delivered to the web through the SWS
-  |     --------------------     |
+  |                              |  Content is delivered to the web through
+  |     --------------------     |  the Semantic Web Service (SWS)
   |     |   Semantix API   |     |
   ------|  Jena & Lucene   |------
         --------------------
