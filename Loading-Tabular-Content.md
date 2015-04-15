@@ -1,20 +1,18 @@
-###Loading Tabular Data Using the provided ETL Tool
-
 Semantix provides and extract transform and load (ETL) tool and API for loading tabular multilingual content into SKOS thesauri. 
 
-####Input Data
+###Input Data
 
-#####Format
+####Format
 
 Input data may be provided as MS Excel or CSV files. The ETL tool takes as input a tabular **dataset**, which is a set of tables. Currently the ETL tool supports two dataset formats:
 - **Excel**: The input dataset is a single spreadsheet, where each sheet is a table.
 - **CSV**: The input dataset is a directory, where each (CSV) file is considered as a table. The separator may be any character. There is not restriction on the file extension.
 
-#####Example
+####Example
 
 An Excel input data example is available for download <a href="http://semantix.ucc.ie/ont/geoscience/geoscience.xlsx" target="_blank">here</a>. This will be referred to as the **geoscience** input data spreadsheet.
 
-#####Structure
+####Structure
 
 The first row (line) of each table (Excel sheet or CSV file) is the header of the table, which contains the attribute/column names. Columns with the same name are permitted as a way to represent attributes with multiple cardinality. In addition, attributes may be multilingual. The language associated with an attribute is specified using the sign '@' and a two-letter language code following the attribute name. An example of a data table is provided below.
 
@@ -34,7 +32,7 @@ Accepted Boolean values are (**case insensitive**):
 - `true`, `t`, `yes`, `y`
 - `false`, `f`, `no`, n
 
-######owl-ontology - [Optional]
+#####owl-ontology - [Optional]
 
 The point of entry to the dataset is the `owl-ontology` table if available. This table provides the following information (attributes):
 - `sws:namespace` - [optional] - Default namespace to be used as a prefix for the SKOS resources (i.e., concepts, collections, and concept schemes).
@@ -44,7 +42,7 @@ The point of entry to the dataset is the `owl-ontology` table if available. This
 
 In the geoscience data spreadsheet example, the base namespace is `http://semantix.ucc.ie/ont/geoscience/`. The concept prefix is `concept/`. This means that the concept referred to by `Magnetometer` (no brackets) will have as a URI `<http://semantix.ucc.ie/ont/geoscience/concept/Magnetometer>`.
 
-######skos-ConceptScheme - [Mandatory]
+#####skos-ConceptScheme - [Mandatory]
 
 This defines all the concept concept schemes (a concept scheme per row). It provides the following information (attributes):
 - `skos:ConceptScheme` - [Mandatory] - Concept scheme identifier (in the form of `<URI>` or `<LocalName>`).
@@ -56,7 +54,7 @@ This defines all the concept concept schemes (a concept scheme per row). It prov
 - `sws:tabular` - [Optional][Boolean][Default=true] - Indicates whether the associated concept definition tables are in a tabular style or triple style (see Concept Definition Tables section below).
 - `sws:sorted` - [Optional][Boolean][Default=false] - Indicates whether the associated concept definition tables are sorted alphabetically by concept name (this is an optimisation feature only useful in the case of triple-based concept definition tables).
 
-######Concept Definition Tables
+#####Concept Definition Tables
 
 A concept definition table provides annotation properties (labels and definitions) for concepts. Concept definitions may be provided in a tabular way, similar to the concept scheme table above, or as (subject, predicate, object) triples.
 
@@ -73,12 +71,12 @@ Concept definition tables in a triple format provide the following information (
 - `rdf:predicate` - [Mandatory] - SKOS annotation property and language (e.g., prefLabel@en, altLabel@en, prefLabel@en, definition@en)
 - `rdf:object` - [Mandatory] - Annotation value
 
-######skos-semanticRelation - [Optional]
+#####skos-semanticRelation - [Optional]
 
 This table provides the list of tables that define concept relationships (relationship tables). The only information to provide in this table is:
 - `sws:table` - [Mandatory] - Name of table within the dataset defining concept semantic relationships.
 
-######Relationship Tables
+#####Relationship Tables
 
 A relationship table provides a list of semantic relationships between concepts. Relationships must be provided in a the following triple format:
 - `rdf:subject` - [Mandatory] - Concept identifier (in the form of `<URI>` or `<LocalName>`). This is the first member of the relationship (subject).
@@ -93,7 +91,7 @@ Below is the list of possible values for the `rdf:predicate` attribute (case sen
 - `broadMatch` or `<<`: "`A broadMatch B`" means that `B` is a broad match for `A` (to be used for concepts in from different schemes)
 - `closeMatch` or `~`: "`A closeMatch B`" means that `B` is a close match for `A` (to be used for concepts in from different schemes)
 
-######skos-Collection - [Optional]
+#####skos-Collection - [Optional]
 
 This table defines the SKOS collections. It provides the following information (attributes):
 - `skos:Collection` - [Mandatory] - Collection identifier (in the form of `<URI>` or `<LocalName>`).
