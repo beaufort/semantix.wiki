@@ -10,7 +10,7 @@ Input data may be provided as MS Excel or CSV files. The ETL tool takes as input
 
 ####Example
 
-An Excel input data example is available for download <a href="http://semantix.ucc.ie/ont/geoscience/geoscience.xlsx" target="_blank">here</a>. This will be referred to as the **geoscience** input data spreadsheet.
+An Excel input data example for the geosciences domain is available for download <a href="http://semantix.ucc.ie/ont/geoscience/geoscience.xlsx" target="_blank">here</a>.
 
 ####Structure
 
