@@ -12,7 +12,7 @@ Input data may be provided as MS Excel or CSV files. The ETL tool takes as input
 
 #####Example
 
-An Excel input data example is available for download <a href="http://semantix.ucc.ie/ont/geoscience/geoscience.xlsx" target="_blank">here</a>.
+An Excel input data example is available for download <a href="http://semantix.ucc.ie/ont/geoscience/geoscience.xlsx" target="_blank">here</a>. This will be referred to as the **geoscience** input data spreadsheet.
 
 #####Structure
 
@@ -28,16 +28,28 @@ ETL input datasets must follow a set of conventions related to the structure and
 
 A SKOS resource (i.e., concept scheme, collection, or concept) must be referred to using one of the following two options:
 - Its **full URI** between angle brackets, such as `<http://semantix.ucc.ie/ont/geoscience/concept/Magnetometer>`,
-- Its local name without brackets, such as `Magnetometer `.
+- Its **local name** without brackets, such as `Magnetometer `.
+
+Accepted Boolean value are (**case insensitive**):
+- `true`, `t`, `yes`, `y`
+- `false`, `f`, `no`, n
 
 ######'owl-ontology' - [Optional]
 The point of entry to the dataset is the `owl-ontology` table if available. This table provides the following information (attributes):
 - `sws:namespace` - [optional] - Default namespace to be used as a prefix for the SKOS resources (i.e., concepts, collections, and concept schemes).
-- `sws:conceptSchemePrefix` - [optional] - If provided then all concept scheme names will be prefixed by this value.
-- `sws:collectionPrefix` - [optional] - If provided then all collection names will be prefixed by this value.
-- `sws:conceptPrefix` - [optional] - If provided then all concept names will be prefixed by this value.
+- `sws:conceptSchemePrefix` - [optional] - Concept Scheme Prefix - If provided then all concept scheme names will be prefixed by this value.
+- `sws:collectionPrefix` - [optional] - Collection Prefix - If provided then all collection names will be prefixed by this value.
+- `sws:conceptPrefix` - [optional] - Concept Prefix -If provided then all concept names will be prefixed by this value.
 
-In the subsequent 
+In the geoscience data spreadsheet example, the base namespace is `http://semantix.ucc.ie/ont/geoscience/`. The concept prefix is `concept/`. This means that the concept referred to by `Magnetometer` (no brackets) will have as a URI `<http://semantix.ucc.ie/ont/geoscience/concept/Magnetometer>`.
 
+######'skos-ConceptScheme' - [Optional]
+This defines all the concept concept schemes (a concept scheme per row). It provides the following information (attributes):
+- `skos:ConceptScheme` - [Mandatory] - Concept scheme identifier (in the form of `<URI>` or `<LocalName>`
+- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept scheme, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
+- `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept scheme. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept schemes.
+- `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept scheme. You can provide as many alternative labels per language as needed.
+- `sws:conceptDefinition` - [Mandatory] - A comma-separated list of table names containing the concepts belonging to this concept scheme.
+- `sws:tabular` - [Optional][Boolean][Default=true]
 
 ####Loading Data
