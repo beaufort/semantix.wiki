@@ -73,7 +73,7 @@ Concept definition tables in a triple format provide the following information (
 - `rdf:predicate` - [Mandatory] - SKOS annotation property and language (e.g., prefLabel@en, altLabel@en, prefLabel@en, definition@en)
 - `rdf:object` - [Mandatory] - Annotation value
 
-######skos-ConceptScheme - [Optional]
+######skos-semanticRelation - [Optional]
 
 This table provides the list of tables that define concept relationships (relationship tables). The only information to provide in this table is:
 - `sws:table` - [Mandatory] - Name of table within the dataset defining concept semantic relationships.
@@ -93,4 +93,11 @@ Below is the list of possible values for the `rdf:predicate` attribute (case sen
 - `broadMatch` or `<<`: "`A broadMatch B`" means that `B` is a broad match for `A` (to be used for concepts in from different schemes)
 - `closeMatch` or `~`: "`A closeMatch B`" means that `B` is a close match for `A` (to be used for concepts in from different schemes)
 
-Please note that, as per the SKOS specification, "`A narrower B`" means that `B` is narrower than `A`. 
+######skos-Collection - [Optional]
+
+This table defines the SKOS collections. It provides the following information (attributes):
+- `skos:Collection` - [Mandatory] - Collection identifier (in the form of `<URI>` or `<LocalName>`).
+- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the collection, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
+- `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the collection. You can provide as many alternative labels per language as needed.
+- `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the collection. You can provide as many alternative labels per language as needed.
+- `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the collection. You can provide as many definitions per language as needed.
