@@ -30,7 +30,7 @@ A SKOS resource (i.e., concept scheme, collection, or concept) must be referred 
 - Its **full URI** between angle brackets, such as `<http://semantix.ucc.ie/ont/geoscience/concept/Magnetometer>`,
 - Its **local name** without brackets, such as `Magnetometer `.
 
-Accepted Boolean value are (**case insensitive**):
+Accepted Boolean values are (**case insensitive**):
 - `true`, `t`, `yes`, `y`
 - `false`, `f`, `no`, n
 
@@ -50,6 +50,9 @@ This defines all the concept concept schemes (a concept scheme per row). It prov
 - `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept scheme. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept schemes.
 - `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept scheme. You can provide as many alternative labels per language as needed.
 - `sws:conceptDefinition` - [Mandatory] - A comma-separated list of table names containing the concepts belonging to this concept scheme.
-- `sws:tabular` - [Optional][Boolean][Default=true]
+- `sws:tabular` - [Optional][Boolean][Default=true] - Indicates whether the associated concept definition tables are in a tabular style or triple style (see Concept Definition Tables section below).
+- `sws:sorted` - [Optional][Boolean][Default=false] - Indicates whether the associated concept definition tables are sorted alphabetically by concept name (this is an optimisation feature only useful in the case of triple-based concept definition tables).
+
+
 
 ####Loading Data
