@@ -63,4 +63,11 @@ Concept definition tables in a tabular format provide the following information 
 - `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept.
 - `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept. You can provide as many alternative labels per language as needed.
 - `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the concept. You can provide as many definitions per language as needed.
+- `skos:topConcept` - [Optional][Boolean][Default=false] - Indicates whether this concept is a top concept in the scheme associated with this table.
 
+Concept definition tables in a triple format provide the following information (attributes):
+- `rdf:subject` - [Mandatory] - Concept identifier (in the form of `<URI>` or `<LocalName>`).
+- `rdf:predicate` - [Mandatory] - SKOS annotation property and language (e.g., prefLabel@en, altLabel@en, prefLabel@en, definition@en)
+- `rdf:object` - [Mandatory] - Annotation value
+
+######'skos-ConceptScheme' - [Optional]
