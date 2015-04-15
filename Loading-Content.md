@@ -43,16 +43,24 @@ The point of entry to the dataset is the `owl-ontology` table if available. This
 
 In the geoscience data spreadsheet example, the base namespace is `http://semantix.ucc.ie/ont/geoscience/`. The concept prefix is `concept/`. This means that the concept referred to by `Magnetometer` (no brackets) will have as a URI `<http://semantix.ucc.ie/ont/geoscience/concept/Magnetometer>`.
 
-######'skos-ConceptScheme' - [Optional]
+######'skos-ConceptScheme' - [Mandatory]
 This defines all the concept concept schemes (a concept scheme per row). It provides the following information (attributes):
-- `skos:ConceptScheme` - [Mandatory] - Concept scheme identifier (in the form of `<URI>` or `<LocalName>`
+- `skos:ConceptScheme` - [Mandatory] - Concept scheme identifier (in the form of `<URI>` or `<LocalName>`).
 - `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept scheme, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
 - `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept scheme. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept schemes.
 - `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept scheme. You can provide as many alternative labels per language as needed.
+- `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the concept scheme. You can provide as many definitions per language as needed.
 - `sws:conceptDefinition` - [Mandatory] - A comma-separated list of table names containing the concepts belonging to this concept scheme.
 - `sws:tabular` - [Optional][Boolean][Default=true] - Indicates whether the associated concept definition tables are in a tabular style or triple style (see Concept Definition Tables section below).
 - `sws:sorted` - [Optional][Boolean][Default=false] - Indicates whether the associated concept definition tables are sorted alphabetically by concept name (this is an optimisation feature only useful in the case of triple-based concept definition tables).
 
+######Concept Definition Tables
+A concept definition table provides annotation properties (labels and definitions) for concepts. Concept definitions may be provided in a tabular way, similar to the concept scheme table above, or as (subject, predicate, object) triples.
 
+Concept definition tables in a tabular format provide the following information (attributes):
+- `skos:ConceptScheme` - [Mandatory] - Concept identifier (in the form of `<URI>` or `<LocalName>`).
+- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
+- `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept.
+- `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept. You can provide as many alternative labels per language as needed.
+- `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the concept. You can provide as many definitions per language as needed.
 
-####Loading Data
