@@ -46,7 +46,7 @@ In the geoscience data spreadsheet example, the base namespace is `http://semant
 
 This defines all the concept concept schemes (a concept scheme per row). It provides the following information (attributes):
 - `skos:ConceptScheme` - [Mandatory] - Concept scheme identifier (in the form of `<URI>` or `<LocalName>`).
-- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept scheme, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
+- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept scheme, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.)
 - `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept scheme. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept schemes.
 - `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept scheme. You can provide as many alternative labels per language as needed.
 - `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the concept scheme. You can provide as many definitions per language as needed.
@@ -60,7 +60,7 @@ A concept definition table provides annotation properties (labels and definition
 
 Concept definition tables in a tabular format provide the following information (attributes):
 - `skos:ConceptScheme` - [Mandatory] - Concept identifier (in the form of `<URI>` or `<LocalName>`).
-- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
+- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the concept, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.)
 - `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the concept. You can provide as many alternative labels per language as needed. For example, you may have 3 `skos:altLabel@en` columns if you provide up to 3 alternative English labels for each concept.
 - `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the concept. You can provide as many alternative labels per language as needed.
 - `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the concept. You can provide as many definitions per language as needed.
@@ -95,7 +95,26 @@ Below is the list of possible values for the `rdf:predicate` attribute (case sen
 
 This table defines the SKOS collections. It provides the following information (attributes):
 - `skos:Collection` - [Mandatory] - Collection identifier (in the form of `<URI>` or `<LocalName>`).
-- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the collection, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.
+- `skos:prefLabel` - [Mandatory][Multilingual] - Preferred label for the collection, one per language (e.g., `skos:prefLabel@en`, `skos:prefLabel@fr`, etc.)
 - `skos:altLabel` - [Optional][Multiple][Multilingual] - Alternative label for the collection. You can provide as many alternative labels per language as needed.
 - `skos:hiddenLabel` - [Optional][Multiple][Multilingual] - Hidden label for the collection. You can provide as many alternative labels per language as needed.
 - `skos:definition` - [Optional][Multiple][Multilingual] - Definition/description for the collection. You can provide as many definitions per language as needed.
+- `skos:ConceptScheme` - [Optional] - A comma-separated list of identifiers of concepts schemes this collection belongs to.
+- `sws:conceptList` - [Optional] - Name of a table within this dataset that contains the list of concepts belonging to this collection (concept member list table).
+
+#####Concept Member List Tables [Optional]
+
+A concept member list table provides a list of concepts belonging to a given collection. Such a table has only one column:
+- `skos:member` - [Mandatory] - Identifier of a concept (in the form of `<URI>` or `<LocalName>`).
+
+#####skos-member - [Optional]
+
+It is possible to provide concept-collection membership relationships as (collection, concept) pairs in a table called `skos-member`. The structure of such a table is as follows:
+- `skos:Collection`: Identifier of a collection (in the form of `<URI>` or `<LocalName>`).
+- `skos:member`: Identifier of a concept (in the form of `<URI>` or `<LocalName>`).
+
+#####skos-member-collection - [Optional]
+
+It is possible to provide collection-collection membership relationships as (collection, collection) pairs in a table called `skos-member-collection`. The structure of such a table is as follows:
+- `skos:Collection`: Identifier of a collection (in the form of `<URI>` or `<LocalName>`).
+- `skos:member`: Identifier of a collection (in the form of `<URI>` or `<LocalName>`).
