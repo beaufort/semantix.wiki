@@ -118,3 +118,11 @@ It is possible to provide concept-collection membership relationships as (collec
 It is possible to provide collection-collection membership relationships as (collection, collection) pairs in a table called `skos-member-collection`. The structure of such a table is as follows:
 - `skos:Collection`: Identifier of a collection (in the form of `<URI>` or `<LocalName>`).
 - `skos:member`: Identifier of a collection (in the form of `<URI>` or `<LocalName>`).
+
+
+###Using the Semantix ETL Tool to load content into the SWS
+
+The Semantix ETL tool can be either downloaded as a JAR included in the Semantix [ZIP](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.zip) or [TAR](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.tar) archives or built from the [Semantix source code](https://github.com/beaufort/semantix). 
+
+
+
