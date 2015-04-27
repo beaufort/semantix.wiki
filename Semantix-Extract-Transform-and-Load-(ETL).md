@@ -36,7 +36,7 @@ OPTIONS
        --extension extension
                  (Optional) For ASCII input data, this specifies the file extension.
                  Default value is '' which means that all files are considered.
-                 Example: 'txt', 'data', '.data', etc.
+                 Example: 'txt', 'csv', '.csv', etc.
        -e    Synonym of --extension
        --format format
                  (Optional) input data format. Supported values are 'excel' and 'ascii'
