@@ -74,7 +74,7 @@ The following is an example of how to call the ETL tool (assuming we are in the 
 ./swsetl.sh -i sit -l "en" input-example/geoscience.xlsx geoscience
 ```
 
-In this example, the `-i sit` option is used to compute all inferences (symmetric properties, inverse properties, and transitive properties).
+In this example, the `-i sit` option is used to compute all inferences (symmetric properties, inverse properties, and transitive properties). The thesaurus language is english (`en`). The input file is `input-example/geoscience.xlsx`, and the output folder is `geoscience`.
 
 ###Java Out of Memory Exceptions
 
@@ -86,4 +86,3 @@ java -Xmx4000m -cp semantix-etl-cl-1.1-jar-with-dependencies.jar ie.cmrc.smtx.et
 ###Limitations
 
 The main limitation of the Semantix ETL tool is inferring transitive relationships in large thesauri (millions of concepts). The current version of the ETL does not provide support for transitive inferences over such large thesauri.
-
