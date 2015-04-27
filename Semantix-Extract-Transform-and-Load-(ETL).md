@@ -70,7 +70,7 @@ OPTIONS
 
 The following is an example of how to call the ETL tool (assuming we are in the same folder as `etl.sh` itself.
 
-```sh
+```
 ./swsetl.sh -i sit -l "en" input-example/geoscience.xlsx geoscience
 ```
 
@@ -80,7 +80,7 @@ In this example, we request from the ETL to compute all inferences (symmetric pr
 
 When computing inference over large vocabularies, you may encounter Java out of memory exception. To avoid such a problem, you need to increase the Java heap specified in the `swsetl.sh` script. For instance, for 4GB of heap space, you use the following command:
 
-```sh
+```
 java -Xmx4000m -cp semantix-etl-cl-1.1-jar-with-dependencies.jar ie.cmrc.smtx.etl.cl.ETL -i sit -l "en" input-example/geoscience.xlsx geoscience
 ```
 ###Limitations
