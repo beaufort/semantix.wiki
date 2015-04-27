@@ -78,7 +78,7 @@ In this example, the `-i sit` option is used to compute all inferences (symmetri
 
 ###Java Out of Memory Exceptions
 
-When computing inference over large vocabularies, you may encounter Java out of memory exception. To avoid such a problem, you need to increase the Java heap specified in the `swsetl.sh` script. For instance, for 4GB of heap space, you use the following command:
+When computing inferences over large vocabularies, you may encounter a Java out of memory exception. To avoid such a problem, you need to increase the Java heap specified in the `swsetl.sh` script. For instance, to allocate 4GB of heap space, you can use the following command:
 
 ```
 java -Xmx4000m -cp semantix-etl-cl-1.1-jar-with-dependencies.jar ie.cmrc.smtx.etl.cl.ETL -i sit -l "en" input-example/geoscience.xlsx geoscience
