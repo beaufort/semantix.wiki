@@ -74,7 +74,7 @@ The following is an example of how to call the ETL tool (assuming we are in the 
 ./swsetl.sh -i sit -l "en" input-example/geoscience.xlsx geoscience
 ```
 
-In this example, the "`-i sit`" option is used to compute all inferences (symmetric properties, inverse properties, and transitive properties).
+In this example, the `-i sit` option is used to compute all inferences (symmetric properties, inverse properties, and transitive properties).
 
 ###Java Out of Memory Exceptions
 
