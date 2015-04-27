@@ -68,7 +68,7 @@ OPTIONS
 
 ###Example
 
-The following is an example of how to call the ETL tool (assuming we are in the same folder as `etl.sh` itself.
+The following is an example of how to call the ETL tool (assuming we are in the same folder as `etl.sh` itself).
 
 ```
 ./swsetl.sh -i sit -l "en" input-example/geoscience.xlsx geoscience
