@@ -16,10 +16,9 @@ To use the ETL tool, you will need an input dataset. For a quick start, you may 
 
 ###ETL Arguments
 
-The Semantix ETL tool accepts the following arguments:
+The Semantix ETL command line tool accepts the following arguments.
 
-**NAME**
-     **swsetl** -- extract, transform, and load data to a semantic web service (SWS) backend
+```sh
 **SYNOPSIS**
      **swsetl** [options] <path/to/data/excel_file/or/ascii_directory.xlsx> [<path/to/output/directory>]
 **ARGUMENTS**
@@ -65,3 +64,4 @@ The Semantix ETL tool accepts the following arguments:
                  Default value is ','.
                  Example: ';' or '|', etc.
        **-s**    Synonym of --separator;
+```
