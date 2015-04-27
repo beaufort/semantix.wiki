@@ -18,7 +18,7 @@ To use the ETL tool, you will need an input dataset. For a quick start, you may 
 
 The Semantix ETL command line tool accepts the following arguments.
 
-```sh
+```
 SYNOPSIS
      swsetl [options] <path/to/data/excel_file/or/ascii_directory.xlsx> [<path/to/output/directory>]
 ARGUMENTS
