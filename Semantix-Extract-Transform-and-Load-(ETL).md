@@ -37,11 +37,11 @@ OPTIONS
                  (Optional) For ASCII input data, this specifies the file extension.
                  Default value is '' which means that all files are considered.
                  Example: 'txt', 'csv', '.csv', etc.
-       -e    Synonym of --extension
-       --format format
+       -e        Synonym of --extension
+       --format  format
                  (Optional) input data format. Supported values are 'excel' and 'ascii'
                  Default value is 'excel'
-       -f    Synonym of --format
+       -f        Synonym of --format
        --infer [s][i][t]
                  (Optional) inferencing options. If not specified inferences will not be computed.
                  Values: any combination of 1 to 3 of the following inferencing options:
@@ -49,21 +49,21 @@ OPTIONS
                      i: infer inverse properties
                      t: infer transitive closure
                  Example: 'sit' for super, inverse, and transtitive property inferencing
-       -i    Synonym of --infer
+       -i        Synonym of --infer
        --transitive
                  (Optional) If this option is used, then the indexer will index transitive
                  collection memberships.
-       -t    Synonym of --transitive
+       -t        Synonym of --transitive
        --languages language code list
                  (Optional) Comma separated list of two-letter language codes.
                  If not specified English (en) will be the only language considered.
                  Example: 'en,fr,es'
-       -l    Synonym of --languages
+       -l        Synonym of --languages
        --separator separator
                  (Optional) For ASCII input data, this specifies the column separator
                  Default value is ','.
                  Example: ';' or '|', etc.
-       -s    Synonym of --separator;
+       -s        Synonym of --separator;
 ```
 
 ###Example
