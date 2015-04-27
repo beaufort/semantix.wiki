@@ -26,7 +26,7 @@ A SKOS resource (i.e., concept scheme, collection, or concept) must be referred 
 
 Accepted Boolean values are (**case insensitive**):
 - `true`, `t`, `yes`, `y`
-- `false`, `f`, `no`, n
+- `false`, `f`, `no`, `n`
 
 ####owl-ontology - [Optional]
 
