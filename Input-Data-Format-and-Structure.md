@@ -14,8 +14,8 @@ The first row (line) of each table (Excel sheet or CSV file) is the header of th
 
 ```
 skos:Concept | skos:prefLabel@en | skos:prefLabel@fr | skos:altLabel@en | skos:altLabel@en
-Coastline    | Coastline         | Littoral          | Shoreline        | Coast
-Seabed       | Seabed            | Fond Marin        | Seafloor         |
+Coastline    | Coastline         | Littoral          | Shoreline        |
+Seabed       | Seabed            | Fond Marin        | Seafloor         | Sea Bottom
 ```
 
 ETL input datasets must follow a set of conventions related to the structure and naming of their tables and attributes.
