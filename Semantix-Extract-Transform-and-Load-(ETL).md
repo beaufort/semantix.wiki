@@ -20,18 +20,18 @@ The Semantix ETL command line tool accepts the following arguments.
 
 ```
 SYNOPSIS
-     swsetl [options] <path/to/data/excel_file/or/ascii_directory.xlsx> [<path/to/output/directory>]
+       swsetl [options] <path/to/data/excel_file/or/ascii_directory.xlsx> [<path/to/output/directory>]
 ARGUMENTS
-     Input file or directory
+       Input file or directory
                  (Mandatory) this may be either un Excel spreadsheet or a directory
                  containing ASCII files (e.g., CSV files).
-     Output directory
+       Output directory
                  (Optional) Directory where the generated outputs will be stored.
                  If the ouput directory is not provided, then outputs will be saved in the
                  current user directory.
 DESCRIPTION
-     Extracts data from an input file or directory and creates a TDB store and an index
-     in the provided output directory, if any, or the current user directory.
+       Extracts data from an input file or directory and creates a TDB store and an index
+       in the provided output directory, if any, or the current user directory.
 OPTIONS
        --extension extension
                  (Optional) For ASCII input data, this specifies the file extension.
