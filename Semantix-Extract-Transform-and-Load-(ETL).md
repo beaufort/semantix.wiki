@@ -38,7 +38,7 @@ OPTIONS
                  Default value is '' which means that all files are considered.
                  Example: 'txt', 'csv', '.csv', etc.
        -e        Synonym of --extension
-       --format  format
+       --format format
                  (Optional) input data format. Supported values are 'excel' and 'ascii'
                  Default value is 'excel'
        -f        Synonym of --format
