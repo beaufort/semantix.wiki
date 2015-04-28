@@ -1,7 +1,8 @@
-The Semantic Web Service (SWS) is a high-level web interface for querying SKOS thesauri. The full SWS specification is available [here](http://semantix.ucc.ie/sws/2.1/specification/Semantic_Web_Service_Specification_20150408.pdf).
+Semantix provides an implementation of the [Semantic Web Service (SWS) 2.1 specification](http://semantix.ucc.ie/sws/2.1/specification/Semantic_Web_Service_Specification_20150408.pdf).
+SWS is a high-level web interface for querying SKOS thesauri.
 
 ###Supported SWS Version and Operations
-The Semantix SWS implements the [SWS 2.1 specification](http://semantix.ucc.ie/sws/2.1/specification/Semantic_Web_Service_Specification_20150408.pdf). The following is the of SWS 2.1 operations supported by Semantix.
+The following is the list of SWS 2.1 operations supported by Semantix.
 
 - **GetConceptSchemes** - 
 Lists available concept schemes with their annotations (labels, definitions, etc.).
@@ -40,8 +41,14 @@ This operation is suitable for small thesauri, and is useful for ontology browse
 - **InterpretKeyword** - 
 Returns the concepts that semantically match a given keyword, within a specified concept scheme and or collection.
 
-
 ###Download and Installation
 
+The Semantix SWS can be either downloaded as a web archive (WAR) included in the Semantix [ZIP](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.zip) or [TAR](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.tar) archives or built from the [Semantix source code](https://github.com/beaufort/semantix).
+
+Installation is straightforward as all you need to do is deploy (copy) the WAR file under the web application folder of your servlet container (e.g., Tomcat, Glassfish, etc.). However, at this stage, the SWS will not be operational as it is not properly configured.
+
+###Configuration
+
+Once the SWS is deployed, you will need to configure it. The main thing is to point the SWS to a folder that contains the thesaurus data
 
 ###Examples
