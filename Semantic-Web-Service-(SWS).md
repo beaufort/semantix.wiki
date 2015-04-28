@@ -43,12 +43,35 @@ Returns the concepts that semantically match a given keyword, within a specified
 
 ###Download and Installation
 
-The Semantix SWS can be either downloaded as a web archive (WAR) included in the Semantix [ZIP](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.zip) or [TAR](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.tar) archives or built from the [Semantix source code](https://github.com/beaufort/semantix).
+The Semantix SWS can be either downloaded as a web archive (WAR) included in the Semantix [ZIP](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.zip) or [TAR](http://semantix.ucc.ie/downloads/1.1/semantix-1.1.tar) archives (`sws/semantix.war`) or built from the [Semantix source code](https://github.com/beaufort/semantix).
 
 Installation is straightforward as all you need to do is deploy (copy) the WAR file under the web application folder of your servlet container (e.g., Tomcat, Glassfish, etc.). However, at this stage, the SWS will not be operational as it is not properly configured.
 
 ###Configuration
 
-Once the SWS is deployed, you will need to configure it. The main thing is to point the SWS to a folder that contains the thesaurus data
+Once the SWS is deployed, you will need to configure it. The SWS configuration file is its web deployment descriptor (`semantix/WEB-INF/web.xml`). The main thing is to point the SWS to a folder that contains the thesaurus data. This is called the thesaurus data folder.
+
+In this section, we assume that you have already used the [Semantix ETL tool](https://github.com/beaufort/semantix/wiki/Semantix-Extract-Transform-and-Load-(ETL)) to load the thesaurus content from tabular format into a thesaurus data folder. Assuming that you called the thesaurus data folder `sws`, it should have the following structure:
+
+```
+sws
+ +--- index
+ |
+ +--- tdb
+```
+
+The first thing to do is to point the SWS to this folder. To do so, you will need to edit the `DATA` parameter in the `web.xml` file. Please specify the absolute path of the thesaurus folder as follows (assuming that your thesaurus data folder is `/home/semantix/sws`):
+
+```xml
+<init-param>
+  <description>
+    Path to the data directory. The data directory must contain a "TDB"
+    directory (triple store) and an "index" directory (indexed data).
+  </description>
+  <param-name>DATA</param-name>
+  <param-value>/home/semantix/sws</param-value>
+</init-param>
+
+```
 
 ###Examples
