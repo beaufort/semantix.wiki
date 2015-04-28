@@ -5,5 +5,5 @@ Semantix is a [Jena](http://jena.apache.org/documentation/ontology/)-based Java 
 * [Loading Tabular Content](https://github.com/beaufort/semantix/wiki/Loading-Tabular-Content)
  - [Input Data Format and Structure](https://github.com/beaufort/semantix/wiki/Input-Data-Format-and-Structure)
  - [Using the Semantix ETL Tool to load content into the SWS](https://github.com/beaufort/semantix/wiki/Semantix-Extract-Transform-and-Load-(ETL))
-* [Using the Java API](https://github.com/beaufort/semantix/wiki/Using-the-Java-API)
 * [Semantic Web Service (SWS)](https://github.com/beaufort/semantix/wiki/Semantic-Web-Service-(SWS))
+* [Using the Java API](https://github.com/beaufort/semantix/wiki/Using-the-Java-API)
