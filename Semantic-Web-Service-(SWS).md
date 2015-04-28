@@ -87,6 +87,8 @@ The second most important thing to configure is the thesaurus languages. For exa
 
 These two configuration parameters (thesaurus data folder and languages) are the most important ones to set in order to get the SWS up and running. There exist other configuration parameters which are documented in the web.xml file.
 
+After configuration, you need to restart your web application server.
+
 ###Examples
 
 You can see the [Marine Debris SWS](http://wcga-vm01.sdsc.edu/semantix/SWS) in action using the following requests:
