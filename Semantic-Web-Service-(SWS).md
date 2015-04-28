@@ -1,7 +1,7 @@
 Semantix provides an implementation of the [Semantic Web Service (SWS) 2.1 specification](http://semantix.ucc.ie/sws/2.1/specification/Semantic_Web_Service_Specification_20150408.pdf).
 SWS is a high-level web interface for querying SKOS thesauri.
 
-###Supported SWS Version and Operations
+###Supported SWS Operations
 The following is the list of SWS 2.1 operations supported by Semantix.
 
 - **GetConceptSchemes** - 
