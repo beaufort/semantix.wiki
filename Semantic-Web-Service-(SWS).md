@@ -89,7 +89,7 @@ These two configuration parameters (thesaurus data folder and languages) are the
 
 ###Examples
 
-You can see the [Marine Debris SWS](http://wcga-vm01.sdsc.edu/semantix/SWS) is action using the following requests:
+You can see the [Marine Debris SWS](http://wcga-vm01.sdsc.edu/semantix/SWS) in action using the following requests:
 - <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetConceptSchemes&elementSet=full">GetConceptSchemes Request</a>
 - <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetCollections&elementSet=full">GetCollections Request</a>
 - <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetConcepts&elementSet=full">GetConcepts Request</a>
