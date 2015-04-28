@@ -55,9 +55,10 @@ In this section, we assume that you have already used the [Semantix ETL tool](ht
 
 ```
 sws
- +--- index
- |
- +--- tdb
+  |
+  +--- index
+  |
+  +--- tdb
 ```
 
 The first thing to do is to point the SWS to this folder. To do so, you will need to edit the `DATA` parameter in the `web.xml` file. Please specify the absolute path of the thesaurus folder as follows (assuming that your thesaurus data folder is `/home/semantix/sws`):
@@ -74,4 +75,25 @@ The first thing to do is to point the SWS to this folder. To do so, you will nee
 
 ```
 
+The second most important thing to configure is the thesaurus languages. For example, is your thesaurus defines concepts in both English and Spanish, the language configuration should look like:
+
+```xml
+<init-param>
+  <description>Comma-separated list of languages (ISO 2-letter codes) supported by this SWS</description>
+  <param-name>LANGS</param-name>
+  <param-value>en,es</param-value>
+</init-param>
+```
+
+These two configuration parameters (thesaurus data folder and languages) are the most important ones to set in order to get the SWS up and running. There exist other configuration parameters which are documented in the web.xml file.
+
 ###Examples
+
+You can see the [Marine Debris SWS](http://wcga-vm01.sdsc.edu/semantix/SWS) is action using the following requests:
+- <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetConceptSchemes&elementSet=full">GetConceptSchemes Request</a>
+- <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetCollections&elementSet=full">GetCollections Request</a>
+- <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetConcepts&elementSet=full">GetConcepts Request</a>
+- <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetConcepts&conceptScheme=http%3A%2F%2Fmarinedebris.ucc.ie%2Font%2F140504%2Fscheme%2FDebrisCategories&elementSet=full">GetConcepts Request, filter by concept scheme</a>
+- <a target="_blank" href="http://wcga-vm01.sdsc.edu/semantix/SWS?request=GetConceptHierarchy&conceptScheme=http%3A%2F%2Fmarinedebris.ucc.ie%2Font%2F140504%2Fscheme%2FDebrisCategories&elementSet=brief">GetConceptHierarchy Request, filter by concept scheme</a>
+
+
