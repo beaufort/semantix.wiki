@@ -13,7 +13,7 @@ The Semantix source code is organised into the following modules:
 
 ###System Architecture
 
-The following diagram illustrates a typical system architecture using Semantix.
+The following diagram illustrates the Semantix architecture.
 
 ```
     ---------------------------------
@@ -43,3 +43,4 @@ The following diagram illustrates a typical system architecture using Semantix.
        and indexes it.
 ```
 
+Semantix provides an [Extract Transform and Load (ETL) tool](https://github.com/beaufort/semantix/wiki/Semantix-Extract-Transform-and-Load-(ETL)) to load [tabular data](https://github.com/beaufort/semantix/wiki/Input-Data-Format-and-Structure) into a triple store ([Jena TDB](https://jena.apache.org/documentation/tdb/)) and an index ([Apache Lucene](https://lucene.apache.org)). the content of the so obtained triple store and index is delivered to the web through a [Semantic Web Service (SWS)](https://github.com/beaufort/semantix/wiki/Semantic-Web-Service-(SWS)).
